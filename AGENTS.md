@@ -1,0 +1,1 @@
+This shop is a React app built with Vite and React Router. There is no Next.js app router. Routes live in `src/App.tsx`. `next/link`, `next/image`, and `next/navigation` resolve to the adapters in `src/shims`.
